@@ -8,13 +8,15 @@ include $(TOPDIR)/rules.mk
 
 LUCI_TITLE:=LuCI support for the generic PWM fan controller
 LUCI_DEPENDS:=+luci-base +fancontrol
+LUCI_CATEGORY:=QuartzWrt
+LUCI_SUBMENU_FORCED:=3. Device-Specific
 LUCI_PKGARCH:=all
 
 PKG_LICENSE:=Apache-2.0
 PKG_MAINTAINER:=JiaY-shi <shi05275@163.com>
 
 PKG_NAME:=luci-app-fancontrol
-PKG_VERSION:=2.2.0
+PKG_VERSION:=2.3.0
 PKG_RELEASE:=1
 
 include $(TOPDIR)/feeds/luci/luci.mk
